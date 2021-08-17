@@ -1,4 +1,4 @@
-#Basic Steps:
+# Basic Steps:
 
 1. Add the repo below on the buldpack in the Heroku as first option, and the monorepo as second option.
 2. Add Config Var:   
