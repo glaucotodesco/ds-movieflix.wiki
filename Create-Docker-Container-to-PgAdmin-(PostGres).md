@@ -1,7 +1,8 @@
 # Steps:
 
 1. docker run -p 80:80 -e 'PGADMIN_DEFAULT_EMAIL=postgres@postgres.com' -e 'PGADMIN_DEFAULT_PASSWORD=123456' -d dpage/pgadmin4
-2. open localhost
+
+2. open by browser and use your local ip
 
 
 # Refs:
